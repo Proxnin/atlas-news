@@ -1,0 +1,26 @@
+# updated_utc=2026-12-15 07:45
+time_utc,currency,name
+2026-12-15 10:00,EUR,ZEW Economic Sentiment Index
+2026-12-15 13:15,USD,ADP Employment Change Weekly
+2026-12-15 13:30,USD,NY Empire State Manufacturing Index / PPI MoM
+2026-12-15 23:50,JPY,Balance of Trade
+2026-12-16 07:00,GBP,Inflation Rate YoY
+2026-12-16 13:30,USD,Retail Sales
+2026-12-16 21:45,NZD,GDP q/q
+2026-12-17 00:30,AUD,Employment Change / Unemployment Rate
+2026-12-17 09:00,EUR,Ifo Business Climate
+2026-12-17 10:00,EUR,CPI
+2026-12-17 12:00,GBP,BoE Interest Rate Decision
+2026-12-17 13:15,EUR,ECB Interest Rate Decision
+2026-12-17 13:30,USD,Jobless Claims / Building Permits / Housing Starts
+2026-12-17 13:45,EUR,ECB Press Conference
+2026-12-17 23:30,JPY,Inflation Rate YoY
+2026-12-18 03:00,JPY,BoJ Interest Rate Decision
+2026-12-18 03:30,JPY,BOJ Policy Rate / Monetary Policy Statement
+2026-12-18 06:30,JPY,BOJ Press Conference
+2026-12-18 07:00,EUR,GfK Consumer Confidence
+2026-12-18 07:00,GBP,Retail Sales
+2026-12-18 13:30,CAD,Retail Sales
+2026-12-18 15:00,USD,Michigan Consumer Sentiment
+2026-12-22 00:30,AUD,RBA Meeting Minutes
+2026-12-22 13:15,USD,ADP Employment Change Weekly
