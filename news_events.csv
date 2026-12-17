@@ -1,9 +1,5 @@
-# updated_utc=2026-12-16 05:42
+# updated_utc=2026-12-17 05:41
 time_utc,currency,name
-2026-12-16 07:00,GBP,Inflation Rate YoY (Nov)
-2026-12-16 13:30,USD,Retail Sales Control Group MoM (Nov) / Retail Sales Ex Autos MoM (Nov)
-2026-12-16 21:45,NZD,GDP q/q
-2026-12-17 00:30,AUD,Employment Change (Nov) / Unemployment Rate (Nov)
 2026-12-17 09:00,EUR,Ifo Business Climate (Dec)
 2026-12-17 10:00,EUR,CPI (Nov)
 2026-12-17 12:00,GBP,BoE Interest Rate Decision
@@ -22,3 +18,4 @@ time_utc,currency,name
 2026-12-22 13:15,USD,ADP Employment Change Weekly (Dec/05)
 2026-12-23 13:30,USD,Core PCE Price Index MoM (Nov) / Core PCE Price Index YoY (Nov)
 2026-12-23 15:00,USD,New Home Sales (Nov) / New Home Sales MoM (Nov)
+2026-12-24 13:30,USD,Continuing Jobless Claims (Dec/12) / Initial Jobless Claims (Dec/19)
