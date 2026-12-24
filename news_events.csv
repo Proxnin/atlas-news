@@ -1,10 +1,8 @@
-# updated_utc=2026-12-23 05:42
+# updated_utc=2026-12-24 05:42
 time_utc,currency,name
-2026-12-23 13:30,CAD,GDP m/m
-2026-12-23 13:30,USD,Core PCE Price Index MoM (Nov) / Core PCE Price Index YoY (Nov)
-2026-12-23 15:00,USD,New Home Sales (Nov) / New Home Sales MoM (Nov)
-2026-12-24 01:05,JPY,BOJ Gov Ueda Speaks
-2026-12-24 13:30,USD,Continuing Jobless Claims (Dec/12) / Initial Jobless Claims (Dec/19)
 2026-12-28 13:30,USD,Goods Trade Balance (Nov)
 2026-12-30 08:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
 2026-12-30 19:00,USD,FOMC Minutes
+2026-12-31 01:30,CNY,NBS Manufacturing PMI (Dec) / NBS Non Manufacturing PMI (Dec)
+2026-12-31 10:00,EUR,Retail Sales YoY (Oct)
+2026-12-31 13:30,USD,Continuing Jobless Claims (Dec/19) / Initial Jobless Claims (Dec/26) / Jobless C
