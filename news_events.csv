@@ -1,4 +1,4 @@
-# updated_utc=2026-12-28 14:22
+# updated_utc=2026-12-29 05:42
 time_utc,currency,name
 2026-12-30 08:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
 2026-12-30 19:00,USD,FOMC Minutes
@@ -8,3 +8,11 @@ time_utc,currency,name
 2027-01-04 08:30,CHF,procure.ch Manufacturing PMI (Dec)
 2027-01-04 08:30,EUR,Unemployment Rate (Dec)
 2027-01-04 10:00,EUR,Unemployment Rate (Nov)
+2027-01-05 07:30,CHF,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
+2027-01-05 07:45,EUR,Inflation Rate YoY (Dec)
+2027-01-05 08:00,EUR,Unemployment Change (Dec)
+2027-01-05 08:55,EUR,Unemployment Change (Dec) / Unemployment Rate (Dec)
+2027-01-05 09:00,EUR,Baden Wuerttemberg CPI MoM (Dec) / Baden Wuerttemberg CPI YoY (Dec) / Bavaria CP
+2027-01-05 10:00,EUR,Inflation Rate YoY (Dec)
+2027-01-05 13:00,EUR,Inflation Rate YoY (Dec)
+2027-01-05 15:00,USD,ISM Manufacturing PMI (Dec) / JOLTs Job Openings (Nov)
