@@ -1,4 +1,4 @@
-# updated_utc=2026-12-29 05:42
+# updated_utc=2026-12-30 05:42
 time_utc,currency,name
 2026-12-30 08:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
 2026-12-30 19:00,USD,FOMC Minutes
@@ -16,3 +16,7 @@ time_utc,currency,name
 2027-01-05 10:00,EUR,Inflation Rate YoY (Dec)
 2027-01-05 13:00,EUR,Inflation Rate YoY (Dec)
 2027-01-05 15:00,USD,ISM Manufacturing PMI (Dec) / JOLTs Job Openings (Nov)
+2027-01-06 00:30,AUD,CPI (Nov) / RBA Trimmed Mean CPI MoM (Nov) / RBA Trimmed Mean CPI YoY (Nov) / RB
+2027-01-06 05:00,JPY,Consumer Confidence (Dec)
+2027-01-06 10:00,EUR,CPI (Dec) / Inflation Rate YoY (Dec)
+2027-01-06 13:15,USD,ADP Employment Change (Dec)
