@@ -1,8 +1,5 @@
-# updated_utc=2026-12-30 05:42
+# updated_utc=2026-12-31 05:41
 time_utc,currency,name
-2026-12-30 08:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
-2026-12-30 19:00,USD,FOMC Minutes
-2026-12-31 01:30,CNY,NBS Manufacturing PMI (Dec) / NBS Non Manufacturing PMI (Dec)
 2026-12-31 10:00,EUR,Retail Sales YoY (Oct)
 2026-12-31 13:30,USD,Continuing Jobless Claims (Dec/19) / Initial Jobless Claims (Dec/26) / Jobless C
 2027-01-04 08:30,CHF,procure.ch Manufacturing PMI (Dec)
@@ -20,3 +17,9 @@ time_utc,currency,name
 2027-01-06 05:00,JPY,Consumer Confidence (Dec)
 2027-01-06 10:00,EUR,CPI (Dec) / Inflation Rate YoY (Dec)
 2027-01-06 13:15,USD,ADP Employment Change (Dec)
+2027-01-07 07:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
+2027-01-07 09:00,EUR,Unemployment Rate (Nov)
+2027-01-07 10:00,EUR,Unemployment Rate (Nov)
+2027-01-07 13:30,USD,Continuing Jobless Claims (Dec/26) / Initial Jobless Claims (Jan/02) / Jobless C
+2027-01-07 15:00,CAD,Ivey PMI s.a (Dec)
+2027-01-07 15:00,USD,Durable Goods Orders ex Defense MoM (Nov) / Durable Goods Orders Ex Transp MoM (
