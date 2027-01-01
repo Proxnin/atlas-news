@@ -1,7 +1,5 @@
-# updated_utc=2026-12-31 05:41
+# updated_utc=2027-01-01 05:42
 time_utc,currency,name
-2026-12-31 10:00,EUR,Retail Sales YoY (Oct)
-2026-12-31 13:30,USD,Continuing Jobless Claims (Dec/19) / Initial Jobless Claims (Dec/26) / Jobless C
 2027-01-04 08:30,CHF,procure.ch Manufacturing PMI (Dec)
 2027-01-04 08:30,EUR,Unemployment Rate (Dec)
 2027-01-04 10:00,EUR,Unemployment Rate (Nov)
@@ -23,3 +21,10 @@ time_utc,currency,name
 2027-01-07 13:30,USD,Continuing Jobless Claims (Dec/26) / Initial Jobless Claims (Jan/02) / Jobless C
 2027-01-07 15:00,CAD,Ivey PMI s.a (Dec)
 2027-01-07 15:00,USD,Durable Goods Orders ex Defense MoM (Nov) / Durable Goods Orders Ex Transp MoM (
+2027-01-08 07:00,EUR,Balance of Trade (Nov)
+2027-01-08 08:00,CHF,Unemployment Rate (Dec)
+2027-01-08 09:30,GBP,DMP 1Y CPI Expectations (Dec)
+2027-01-08 10:00,EUR,Retail Sales MoM (Nov) / Retail Sales YoY (Nov)
+2027-01-08 13:30,CAD,Employment Change (Dec) / Unemployment Rate (Dec)
+2027-01-08 13:30,USD,Non Farm Payrolls (Dec) / Nonfarm Payrolls Private (Dec) / U-6 Unemployment Rate
+2027-01-08 15:00,USD,Michigan Consumer Sentiment (Jan)
