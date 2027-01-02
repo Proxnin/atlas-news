@@ -1,4 +1,4 @@
-# updated_utc=2027-01-01 05:42
+# updated_utc=2027-01-02 05:41
 time_utc,currency,name
 2027-01-04 08:30,CHF,procure.ch Manufacturing PMI (Dec)
 2027-01-04 08:30,EUR,Unemployment Rate (Dec)
@@ -28,3 +28,4 @@ time_utc,currency,name
 2027-01-08 13:30,CAD,Employment Change (Dec) / Unemployment Rate (Dec)
 2027-01-08 13:30,USD,Non Farm Payrolls (Dec) / Nonfarm Payrolls Private (Dec) / U-6 Unemployment Rate
 2027-01-08 15:00,USD,Michigan Consumer Sentiment (Jan)
+2027-01-09 01:30,CNY,Inflation Rate YoY (Dec)
